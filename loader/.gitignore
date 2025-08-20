@@ -1,0 +1,11 @@
+**/*.code-workspace
+**/.cache
+**/.ccls
+**/.ccls-cache
+**/.mxproject
+**/.vscode
+**/_build
+**/build
+**/compile_commands.json
+**/.mypy_cache
+**/*.~undo-tree~
